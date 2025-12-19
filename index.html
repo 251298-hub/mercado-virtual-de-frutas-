@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>León Frutas Frescas - Andahuaylas | Pedidos Directos</title>
+    <!-- Tailwind CSS para diseño moderno y rápido -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        .font-handwriting {
+            font-family: 'Caveat', cursive;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                        url('https://images.unsplash.com/photo-1610832958506-aa56368176cf?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .fruit-card {
+            transition: all 0.3s ease;
+        }
+        .fruit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/51901592737?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20frutas%20frescas" 
+       target="_blank"
+       class="whatsapp-float bg-green-500 text-white w-16 h-16 rounded-full shadow-2xl hover:bg-green-600 transition-all flex items-center justify-center animate-bounce">
+        <i class="fab fa-whatsapp text-4xl"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <a href="#" class="text-2xl font-bold text-green-600 flex items-center hover:scale-105 transition-transform">
+                    <i class="fas fa-leaf mr-2 text-orange-500"></i> León <span class="text-orange-500 ml-1">Frutas</span>
+                </a>
+            </div>
+            <div class="hidden md:flex gap-8 font-medium text-slate-600">
+                <a href="#inicio" class="hover:text-green-600 transition">Inicio</a>
+                <a href="#catalogo" class="hover:text-green-600 transition">Hacer Pedido</a>
+                <a href="#beneficios" class="hover:text-green-600 transition">Beneficios</a>
+                <a href="#contacto" class="hover:text-green-600 transition">Contacto</a>
+            </div>
+            <a href="#catalogo" class="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition hidden sm:block shadow-lg shadow-green-600/30">
+                Ver Ofertas
+            </a>
+            <!-- Mobile Menu Button (Visual Only for this demo) -->
+            <button class="md:hidden text-2xl text-slate-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-bg h-[75vh] flex items-center justify-center text-center text-white px-6 relative">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <div class="max-w-4xl relative z-10">
+            <span class="bg-orange-500 text-white px-6 py-2 rounded-full text-sm font-bold mb-6 inline-block animate-pulse shadow-lg">
+                ¡DELIVERY GRATIS EN ANDAHUAYLAS! 🚚
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 drop-shadow-lg leading-tight">
+                Frescura del Campo <br> a tu Mesa
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 font-light drop-shadow-md text-slate-100">
+                Las frutas más selectas de la región, escogidas con cariño y enviadas directamente a tu hogar en <span class="font-bold text-orange-400 underline decoration-wavy">Andahuaylas</span>.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#catalogo" class="bg-white text-green-600 text-lg font-bold px-8 py-4 rounded-xl shadow-xl hover:bg-slate-100 transition-all flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                    <i class="fas fa-shopping-basket"></i> Ver Catálogo
+                </a>
+                <a href="https://wa.me/51901592737?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20frutas%20frescas" 
+                   target="_blank"
+                   class="bg-green-500 hover:bg-green-600 text-white text-lg font-bold px-8 py-4 rounded-xl shadow-xl transition-all flex items-center justify-center gap-2 transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-2xl"></i> Pedido Rápido
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Catálogo de Ventas Directas -->
+    <section id="catalogo" class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-slate-900 mb-2">Haz tu Pedido Directo</h2>
+                <p class="text-orange-500 font-bold uppercase tracking-widest text-sm mb-4">Selecciona tus favoritas</p>
+                <div class="w-24 h-1 bg-green-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                
+                <!-- Producto 1: Manzanas -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=500&auto=format&fit=crop" alt="Manzanas" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-green-700 shadow-sm">Oferta</div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Manzana Roja Delicia</h3>
+                        <p class="text-slate-500 text-sm mb-4 line-clamp-2">Crocante, dulce y muy fresca. Perfecta para la lonchera.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Manzanas%20Rojas" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 2: Plátanos -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?q=80&w=500&auto=format&fit=crop" alt="Plátanos" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Plátano de Seda</h3>
+                        <p class="text-slate-500 text-sm mb-4">Ideal para el desayuno y energía diaria. Sin manchas.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Plátanos%20de%20Seda" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 3: Naranjas -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=500&auto=format&fit=crop" alt="Naranjas" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Naranja Valencia</h3>
+                        <p class="text-slate-500 text-sm mb-4">Pura vitamina C. Muy jugosa, ideal para extractos.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Naranjas%20para%20jugo" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 4: Fresas -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://previews.123rf.com/images/ruletka/ruletka1803/ruletka180300012/97519225-large-ripe-strawberry-child-holds-two-huge-strawberries-in-his-hands.jpg" alt="Fresas" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-xs font-bold text-red-600 shadow-sm">Premium</div>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Fresas Seleccionadas</h3>
+                        <p class="text-slate-500 text-sm mb-4">Fresas grandes, dulces y brillantes. Listas para comer.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20un%20kilo%20de%20Fresas" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 5: Mango -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?q=80&w=500&auto=format&fit=crop" alt="Mango" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Mango Kent</h3>
+                        <p class="text-slate-500 text-sm mb-4">Carnoso, sin fibra y muy dulce. Calidad de exportación.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Mangos%20Kent" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 6: Piña -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?q=80&w=500&auto=format&fit=crop" alt="Piña" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Piña Golden</h3>
+                        <p class="text-slate-500 text-sm mb-4">La más dulce. Corazón comestible, perfecta para trozar.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Piña%20Golden" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 7: Uvas -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="data:image/jpeg;base64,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" alt="Uvas" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Uva Italia / Red Globe</h3>
+                        <p class="text-slate-500 text-sm mb-4">Uvas frescas, grandes y crujientes. Ideales para el postre.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Uvas%20frescas" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 8: Kiwi -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://meufestval.vtexassets.com/arquivos/ids/188704/kiwi-importado-kg-festval-2012.jpg?v=638060332450600000" alt="Kiwi" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Kiwi Importado</h3>
+                        <p class="text-slate-500 text-sm mb-4">Textura perfecta y sabor único. Alto contenido de fibra.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Kiwis" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 9: Papaya -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://selva.com.pe/wp-content/uploads/2020/08/papaya.jpg" alt="Papaya" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Papaya Selva</h3>
+                        <p class="text-slate-500 text-sm mb-4">Fruta suave para una buena digestión. Dulce natural.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Papaya%20fresca" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 10: Sandía -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?q=80&w=500&auto=format&fit=crop" alt="Sandía" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Sandía sin Pepa</h3>
+                        <p class="text-slate-500 text-sm mb-4">Súper hidratante y refrescante. Perfecta para el calor.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Sandía" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 11: Arándanos -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1498557850523-fd3d118b962e?q=80&w=500&auto=format&fit=crop" alt="Arándanos" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Arándanos Azules</h3>
+                        <p class="text-slate-500 text-sm mb-4">El superalimento para tu familia. Ricos en antioxidantes.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Arándanos" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 12: Granadilla -->
+                <div class="fruit-card bg-white rounded-3xl shadow-lg shadow-slate-200/50 overflow-hidden flex flex-col border border-slate-100">
+                    <div class="relative overflow-hidden group">
+                        <img src="data:image/jpeg;base64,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" alt="Granadilla" class="h-56 w-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-xl font-bold mb-1 text-slate-800">Granadilla Especial</h3>
+                        <p class="text-slate-500 text-sm mb-4">Dulce, con mucha pulpa y cáscara dura. La favorita de los niños.</p>
+                        <a href="https://wa.me/51901592737?text=Hola,%20quisiera%20pedir%20Granadillas" target="_blank" class="mt-auto w-full bg-green-50 text-green-700 border border-green-200 py-3 rounded-xl font-bold hover:bg-green-600 hover:text-white hover:border-transparent transition-all flex items-center justify-center gap-2 group">
+                            <i class="fab fa-whatsapp text-lg group-hover:scale-110 transition-transform"></i> Pedir ahora
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Beneficios -->
+    <section id="beneficios" class="py-16 bg-green-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-900">¿Por qué elegirnos?</h2>
+                <div class="w-16 h-1 bg-orange-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md text-green-600 text-3xl">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Delivery Rápido</h3>
+                    <p class="text-slate-600">Llevamos tu pedido a la puerta de tu casa en Andahuaylas en tiempo récord.</p>
+                </div>
+                <div class="p-6">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md text-green-600 text-3xl">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Selección Manual</h3>
+                    <p class="text-slate-600">Escogemos cada fruta como si fuera para nuestra propia familia.</p>
+                </div>
+                <div class="p-6">
+                    <div class="bg-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 shadow-md text-green-600 text-3xl">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Garantía de Calidad</h3>
+                    <p class="text-slate-600">Si alguna fruta no llega en perfecto estado, te la cambiamos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-slate-900 text-slate-300 py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <span class="text-2xl font-bold text-white flex items-center mb-4">
+                        <i class="fas fa-leaf mr-2 text-green-500"></i> León Frutas
+                    </span>
+                    <p class="mb-4">Tu mejor opción en frutas frescas y saludables en Andahuaylas.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-green-600 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-green-600 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-green-600 hover:text-white transition"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white text-lg font-bold mb-4">Contacto</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone text-green-500"></i>
+                            <span>+51 901 592 737</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-envelope text-green-500"></i>
+                            <span>pedidos@leonfrutas.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-map-marker-alt text-green-500"></i>
+                            <span>Andahuaylas, Apurímac</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white text-lg font-bold mb-4">Horario de Atención</h3>
+                    <ul class="space-y-2">
+                        <li class="flex justify-between">
+                            <span>Lunes - Sábado</span>
+                            <span class="text-white">7:00 AM - 7:00 PM</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Domingo</span>
+                            <span class="text-white">8:00 AM - 2:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 mt-10 pt-6 text-center text-sm">
+                <p>&copy; 2024 León Frutas Frescas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
